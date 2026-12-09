@@ -6,23 +6,17 @@
 
 <div align="center">
 
+<img src="assets/banner.svg" alt="Awesome Cash Flow Snapshot Banner" width="100%" />
 
+<br />
 
-<a href="https://github.com"><img src="https://shields.io" alt="Awesome"/></a><a href="https://discord.gg"><img src="https://shields.io" alt="Discord" /></a>
-
-[![Awesome](https://awesome.re)](https://github.com)
-
-[![GitHub_Stars](https://shields.io)](https://github.com)
-
-[![GitHub forks](https://shields.io)](https://github.com)
-
-[![Contributions Welcome](https://shields.io)](CONTRIBUTING.md)
-
-[![License: MIT](https://shields.io)](LICENSE)
-
-<a href="https://github.com"><img alt="GitHub followers" src="https://shields.io" /></a>
-
-
+<a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+[![GitHub Stars](https://img.shields.io/github/stars/ishandutta2007/Awesome-Cash-Flow-Snapshot?style=social)](https://github.com/ishandutta2007/Awesome-Cash-Flow-Snapshot/stargazers)
+[![GitHub Forks](https://img.shields.io/github/forks/ishandutta2007/Awesome-Cash-Flow-Snapshot?style=social)](https://github.com/ishandutta2007/Awesome-Cash-Flow-Snapshot/network/members)
+[![Contributions Welcome](https://img.shields.io/badge/contributions-welcome-brightgreen.svg?style=flat)](CONTRIBUTING.md)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+<a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 
 </div>
 
@@ -116,9 +110,7 @@ This repository tracks the end-to-end cash flow snapshot and real-time liquidity
 
 ## 📊 Sector Overview & Market Dynamics
 
-
-
-> The global SMB & mid-market Cash Flow Management, Financial Reporting, and Treasury Visibility software market exceeds **$12 billion** annually and is rapidly shifting toward **real-time visual snapshots** powered by direct Open Banking APIs and cloud accounting sync. Platforms like **Xero (Business Snapshot)**, **Helm**, **Float**, **Pulse**, and **Dryrun** give founders and advisors instant visual clarity on cash position and short-term runway, while **Fathom**, **Jirav**, **Agicap**, **Trovata**, and **Cashforce (TIS)** extend snapshot dashboards into multi-entity and enterprise liquidity intelligence—complemented by self-hosted open-source leaders like **Firefly III**, **Actual Budget**, **ERPNext**, and **Metabase**.
+> The global SMB and mid-market **Cash Flow Management, Financial Reporting, and Treasury Visibility** software market exceeds **$12 billion** annually and is growing rapidly as teams replace static spreadsheets with **real-time visual cash flow snapshots** powered by Open Banking APIs and cloud accounting sync. The sector is **moderately fragmented**—not a winner-take-all market—with core cloud accounting incumbents (**Xero**, **QuickBooks**) anchoring SMBs, specialized cash-flow snapshot tools (**Float**, **Pulse**, **Helm**, **Fathom**, **Jirav**) serving founders and virtual CFOs, and enterprise multi-bank liquidity platforms (**Trovata**, **Agicap**, **Cashforce / TIS**) competing alongside self-hosted open-source leaders (**Firefly III**, **Actual Budget**, **ERPNext**, **Metabase**).
 
 
 
@@ -149,3 +141,50 @@ Below is a detailed comparison of commercial SaaS platforms for Cash Flow Snapsh
 | **[Cashforce (TIS — Treasury Intelligence Solutions)](https://tispayments.com)** | **~$250M+ Parent Valuation** (Acquired by TIS; $130M+ raised) | ⚙️ Enterprise **Cash Visibility, Forecasting & Working Capital Analytics** engine providing real-time liquidity snapshots and ML-predicted customer AR collections. | ERP open-item (`AR`/`AP`) integration, multi-bank connectivity & cash-flow variance snapshots | **~$1,500–$2,500+/month** (starts; enterprise SaaS scoped by entities & ERP connectors) | **No free-forever plan**; tailored enterprise cash-visibility demo upon request |
 
 | **[Jirav](https://jirav.com)** | **~$100M+ Valuation** ($33M+ raised, Series B) | ⚙️ All-in-one FP&A and executive dashboard suite delivering visual cash-runway snapshots, three-statement forecasts, and automated board reporting for SMBs. | Direct sync with QuickBooks Online, Xero, NetSuite, Gusto, Rippling & Stripe | **~$10,000–$15,000/year** (Starter; scales by entity/seats) | **14-day free trial** with pre-built executive cash-snapshot & runway templates |
+
+---
+
+## 🛠️ Open-Source GitHub Projects
+
+### 🏆 Top Open-Source Repositories (Ranked by Stars)
+
+| Project | Stars | Category | Core Cash Flow Snapshot & Liquidity Capabilities |
+|:---|:---|:---|:---|
+| **[Apache Superset](https://github.com/apache/superset)** | [![GitHub Stars](https://img.shields.io/github/stars/apache/superset?style=social&color=white)](https://github.com/apache/superset/stargazers) | 📊 BI & Cash Dashboards | Enterprise-grade open-source BI platform for building real-time treasury, AR/AP aging, and multi-entity cash-position dashboards. |
+| **[Metabase](https://github.com/metabase/metabase)** | [![GitHub Stars](https://img.shields.io/github/stars/metabase/metabase?style=social&color=white)](https://github.com/metabase/metabase/stargazers) | 📊 BI & Cash Dashboards | Self-hosted analytics & executive scorecard tool for instant SQL-backed cash-in/cash-out and runway visualizations. |
+| **[Odoo](https://github.com/odoo/odoo)** | [![GitHub Stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers) | 🏢 Open-Source ERP | Modular ERP with integrated accounting, live bank reconciliation, and cash-flow statement snapshot widgets. |
+| **[ERPNext](https://github.com/frappe/erpnext)** | [![GitHub Stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers) | 🏢 Open-Source ERP | Full-stack open-source ERP featuring real-time cash-flow statements, accounts receivable/payable aging, and bank balance cards. |
+| **[Firefly III](https://github.com/firefly-iii/firefly-iii)** | [![GitHub Stars](https://img.shields.io/github/stars/firefly-iii/firefly-iii?style=social&color=white)](https://github.com/firefly-iii/firefly-iii/stargazers) | 💰 Self-Hosted Ledger | Popular self-hosted double-entry financial manager with net-worth, cash-flow, and budget snapshot charts. |
+| **[Actual Budget](https://github.com/actualbudget/actual)** | [![GitHub Stars](https://img.shields.io/github/stars/actualbudget/actual?style=social&color=white)](https://github.com/actualbudget/actual/stargazers) | 💰 Self-Hosted Ledger | Local-first, privacy-focused budgeting and cash-position app with fast net-cash-flow and account-balance views. |
+| **[Tremor](https://github.com/tremorlabs/tremor)** | [![GitHub Stars](https://img.shields.io/github/stars/tremorlabs/tremor?style=social&color=white)](https://github.com/tremorlabs/tremor/stargazers) | 🧩 Dashboard UI Kit | React component library purpose-built for clean financial KPI cards, cash-flow area charts, and executive scorecards. |
+| **[Maybe Finance](https://github.com/maybe-finance/maybe)** | [![GitHub Stars](https://img.shields.io/github/stars/maybe-finance/maybe?style=social&color=white)](https://github.com/maybe-finance/maybe/stargazers) | 💰 Personal & Wealth OS | Modern open-source personal finance and net-worth snapshot platform with multi-account cash visibility. |
+| **[Akaunting](https://github.com/akaunting/akaunting)** | [![GitHub Stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers) | 🧾 SMB Accounting | Free, open-source online accounting software for SMBs with visual cash-flow, invoice, and expense snapshot dashboards. |
+| **[Evidence](https://github.com/evidence-dev/evidence)** | [![GitHub Stars](https://img.shields.io/github/stars/evidence-dev/evidence?style=social&color=white)](https://github.com/evidence-dev/evidence/stargazers) | 📝 Code-Driven BI | Markdown + SQL business intelligence framework for generating automated weekly/monthly cash-flow snapshot reports. |
+| **[Fava (Beancount)](https://github.com/beancount/fava)** | [![GitHub Stars](https://img.shields.io/github/stars/beancount/fava?style=social&color=white)](https://github.com/beancount/fava/stargazers) | 📒 Plain-Text Accounting | Interactive web UI for Beancount plain-text ledgers with balance-sheet, income-statement, and cash-flow visualizations. |
+| **[GnuCash](https://github.com/Gnucash/gnucash)** | [![GitHub Stars](https://img.shields.io/github/stars/Gnucash/gnucash?style=social&color=white)](https://github.com/Gnucash/gnucash/stargazers) | 📒 Double-Entry Ledger | Mature open-source double-entry accounting system supporting OFX/QFX bank imports and cash-flow summary reports. |
+| **[hledger](https://github.com/simonmichael/hledger)** | [![GitHub Stars](https://img.shields.io/github/stars/simonmichael/hledger?style=social&color=white)](https://github.com/simonmichael/hledger/stargazers) | 📒 Plain-Text Accounting | Fast, scriptable plain-text accounting tool with CLI and web-based cash-flow and balance-sheet snapshots. |
+| **[Moov ISO 20022](https://github.com/moov-io/iso20022)** | [![GitHub Stars](https://img.shields.io/github/stars/moov-io/iso20022?style=social&color=white)](https://github.com/moov-io/iso20022/stargazers) | 🏦 Banking Standards | Go library for reading and writing ISO 20022 (`camt.052` / `camt.053`) bank statement messages powering live cash positioning. |
+
+---
+
+## 📈 Star History
+
+[![Star History Chart](https://api.star-history.com/svg?repos=ishandutta2007/Awesome-Cash-Flow-Snapshot&type=Date)](https://star-history.com/#ishandutta2007/Awesome-Cash-Flow-Snapshot&Date)
+
+---
+
+## 💖 Support
+
+If you find this curated directory helpful, please consider starring the repository ⭐ or sharing it with founders, CFOs, and finance engineering teams!
+
+---
+
+## 🤝 How to Contribute
+
+Contributions are welcome! Please feel free to submit a Pull Request to add new **Cash Flow Snapshot SaaS platforms**, **open-source financial dashboards**, or **open-banking/statement parsers**.
+
+---
+
+## ⚖️ Disclaimer
+
+Pricing, valuations, and feature sets are provided for informational purposes only and may change over time. Always verify current plans directly with each vendor or repository.

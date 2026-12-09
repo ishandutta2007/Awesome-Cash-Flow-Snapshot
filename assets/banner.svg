@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="100%" height="320">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1120" />
+      <stop offset="50%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#064e3b" />
+    </linearGradient>
+    <linearGradient id="waveGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.35" />
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0.25" />
+    </linearGradient>
+    <radialGradient id="orb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.25" />
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="orb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.2" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e293b" stroke-width="1" stroke-opacity="0.5" />
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="320" rx="16" fill="url(#bgGrad)" />
+  <rect width="1200" height="320" rx="16" fill="url(#grid)" />
+
+  <!-- Ambient Orbs (Background) -->
+  <circle cx="220" cy="160" r="180" fill="url(#orb1)">
+    <animate attributeName="r" values="160;200;160" dur="8s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="980" cy="140" r="160" fill="url(#orb2)">
+    <animate attributeName="r" values="150;190;150" dur="10s" repeatCount="indefinite" />
+  </circle>
+
+  <!-- Animated Cash Flow Wave (Background) -->
+  <path d="M0,250 Q150,210 300,240 T600,220 T900,245 T1200,210 L1200,320 L0,320 Z" fill="url(#waveGrad)">
+    <animate attributeName="d"
+      values="M0,250 Q150,210 300,240 T600,220 T900,245 T1200,210 L1200,320 L0,320 Z;
+              M0,235 Q150,260 300,225 T600,245 T900,215 T1200,240 L1200,320 L0,320 Z;
+              M0,250 Q150,210 300,240 T600,220 T900,245 T1200,210 L1200,320 L0,320 Z"
+      dur="7s" repeatCount="indefinite" />
+  </path>
+
+  <!-- Animated Sparkline & Nodes (Background, lower/side) -->
+  <polyline points="60,265 220,235 380,255 540,210 700,230 860,195 1020,220 1140,185"
+    fill="none" stroke="#34d399" stroke-width="2.5" stroke-opacity="0.6" stroke-dasharray="1200" stroke-dashoffset="0">
+    <animate attributeName="stroke-dashoffset" values="1200;0" dur="3s" fill="freeze" />
+  </polyline>
+  <circle cx="540" cy="210" r="4" fill="#34d399" opacity="0.8">
+    <animate attributeName="r" values="3;6;3" dur="2.5s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="860" cy="195" r="4" fill="#38bdf8" opacity="0.8">
+    <animate attributeName="r" values="3;6;3" dur="3s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="1140" cy="185" r="5" fill="#10b981" opacity="0.9">
+    <animate attributeName="r" values="4;7;4" dur="2s" repeatCount="indefinite" />
+  </circle>
+
+  <!-- Foreground Title & Subtitle (Always on top, never obscured) -->
+  <g transform="translate(600, 125)" text-anchor="middle">
+    <text x="0" y="0" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="46" font-weight="800" fill="#f8fafc" letter-spacing="-0.5">
+      Awesome Cash Flow Snapshot
+    </text>
+    <text x="0" y="44" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="500" fill="#94a3b8">
+      Real-Time Liquidity Visibility, AR/AP Positioning &amp; Financial Dashboard Ecosystem
+    </text>
+  </g>
+</svg>
