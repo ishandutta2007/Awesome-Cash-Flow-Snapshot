@@ -169,13 +169,17 @@ Below is a detailed comparison of commercial SaaS platforms for Cash Flow Snapsh
 
 ## 📈 Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=ishandutta2007/Awesome-Cash-Flow-Snapshot&type=Date)](https://star-history.com/#ishandutta2007/Awesome-Cash-Flow-Snapshot&Date)
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Cash-Flow-Snapshot&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Cash-Flow-Snapshot&type=date&legend=top-left)
 
 ---
 
 ## 💖 Support
 
-If you find this curated directory helpful, please consider starring the repository ⭐ or sharing it with founders, CFOs, and finance engineering teams!
+Thank you for exploring **Awesome Cash Flow Snapshot**! If you find this curated directory helpful, please consider:
+- ⭐ **Starring** the repository on GitHub
+- 🍴 **Forking** and contributing your favorite tools
+- 📢 **Sharing** it with founders, CFOs, and finance engineering teams
+- ☕ **Buying me a coffee** via the [GitHub Sponsor Dashboard](https://github.com/sponsors/ishandutta2007)
 
 ---
 
